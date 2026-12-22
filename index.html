@@ -214,8 +214,8 @@ function bindForm(id,fn){
 }
 /* ===== TEAM LOGIN SETTINGS: paste the two values from Firebase here ===== */
 /* To share data between partners, fill these three from YOUR OWN new Firebase project */
-var FB={apiKey:'',email:''};
-var DB='',RK='dehyro-rt',ready=false,pending=false,pushT=null,pollT=null,tok=null,tokExp=0,rtok=null;
+var FB={apiKey:'AIzaSyDlsTuMdk55j6pgzN9kLgOdddvj_qS0K_Y',email:'shubhamraut9595@gmail.com'};
+var DB='https://dehyro-2a157-default-rtdb.asia-southeast1.firebasedatabase.app/sheet.json',RK='dehyro-rt',ready=false,pending=false,pushT=null,pollT=null,tok=null,tokExp=0,rtok=null;
 var syncEl=document.createElement('div');syncEl.id='sync';document.body.appendChild(syncEl);
 function setSync(t,bad){syncEl.textContent=(bad?'\u26A0 ':'\u25CF ')+t;syncEl.className=bad?'bad':'';}
 var lock=document.createElement('div');lock.id='lock';lock.hidden=true;
